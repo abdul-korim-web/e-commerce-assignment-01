@@ -4,6 +4,7 @@ import cors from "cors"
 import dotenv from "dotenv"
 import { userRoute } from "./src/Routes/userRoute.js"
 import { databaseConfig } from "./src/config/db.js"
+import { productRouter } from "./src/Routes/productRoute.js"
 
 
 //  app init 
@@ -15,6 +16,7 @@ dotenv.config()
 databaseConfig()
 //  routes 
 app.use(`/user`,userRoute)
+app.use(`/product`,productRouter)
 
 
 
